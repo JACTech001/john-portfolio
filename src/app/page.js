@@ -346,6 +346,22 @@ export default function Home() {
             <p className="experience-card__place">ICT Centre, University of Nigeria, Nsukka · Digitalization Unit</p>
             <p>Completed a six-month industrial training placement, gaining practical exposure to ICT-centre workflows and digital operations.</p>
           </article>
+          <article className="experience-card">
+            <div className="experience-card__top">
+              <span className="experience-card__label">SOFTWARE DEVELOPMENT</span>
+            </div>
+            <h3>Software Developer</h3>
+            <p className="experience-card__place">ACE ICT-Educational Enterprise</p>
+            <p>Software development experience involving the design and development of digital solutions.</p>
+          </article>
+          <article className="experience-card">
+            <div className="experience-card__top">
+              <span className="experience-card__label">WRITING EXPERIENCE</span>
+            </div>
+            <h3>Ghostwriting & Academic/Research Writing</h3>
+            <p className="experience-card__place">Writing and research</p>
+            <p>Experience in ghostwriting and academic/research writing, including developing written content that reflects a client’s brief and supporting academic work through research, structured writing and project documentation.</p>
+          </article>
           <article className="experience-card experience-card--learning">
             <div className="experience-card__top">
               <span className="experience-card__label">CURRENT LEARNING</span>
