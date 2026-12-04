@@ -590,3 +590,30 @@ button { font: inherit; }
     min-width: 0;
   }
 }
+
+
+/* Clearly distinguish independently initiated work from collaborative contributions */
+.project-labels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 8px;
+}
+.project-labels .project-category { margin: 0; }
+.project-ownership {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 999px;
+  padding: 5px 9px;
+  color: #e5e5e5;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+.project-ownership--contribution {
+  border-color: rgba(130,190,255,.35);
+  color: #b8d9ff;
+  background: rgba(80,145,220,.08);
+}
