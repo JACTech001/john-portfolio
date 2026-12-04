@@ -9,6 +9,7 @@ const projects = [
   {
     number: "01",
     name: "SACA-VS",
+    ownership: "Personal project",
     category: "Blockchain · AI · Web application",
     description: "A secure academic certificate management and verification platform exploring blockchain-backed trust and AI-assisted workflows.",
     tags: ["React", "Node.js", "PostgreSQL", "Prisma"],
@@ -20,6 +21,7 @@ const projects = [
   {
     number: "02",
     name: "Student Discussion Forum",
+    ownership: "Personal project",
     category: "Community · Full-stack application",
     description: "A discussion and learning platform designed to bring conversations, study resources and student engagement into one place.",
     tags: ["React", "Firebase", "Firestore"],
@@ -31,6 +33,7 @@ const projects = [
   {
     number: "03",
     name: "SOG",
+    ownership: "Personal project",
     category: "Property discovery · Marketplace",
     description: "A marketplace concept focused on property discovery and pre-owned items, designed with room to grow beyond its initial market.",
     tags: ["Product design", "Web development"],
@@ -40,6 +43,7 @@ const projects = [
   {
     number: "04",
     name: "CroppTech Commerce",
+    ownership: "Personal project",
     category: "E-commerce · Full-stack application",
     description: "A fashion commerce platform with a responsive storefront, customer authentication, cart and checkout flows, server-validated orders, Nigerian delivery configuration and protected bank-transfer receipt handling.",
     tags: ["Next.js", "React", "Neon PostgreSQL", "Prisma", "Cloudinary"],
@@ -49,6 +53,7 @@ const projects = [
   {
     number: "05",
     name: "CroppTech Lead Finder",
+    ownership: "Personal project",
     category: "Business intelligence · Prospecting tool",
     description: "A local-first prospect discovery dashboard for Nigerian businesses, with OpenStreetMap-powered search, qualification, contact research, outreach tracking and CSV, JSON and PDF exports.",
     tags: ["Node.js", "JavaScript", "OpenStreetMap", "Nominatim", "Overpass"],
@@ -58,6 +63,7 @@ const projects = [
   {
     number: "06",
     name: "STELLAR",
+    ownership: "Team contribution",
     category: "Blockchain · Fintech · Decentralised application",
     description: "A blockchain-based rotating savings circles concept inspired by Ajo and Esusu, using Stellar and Soroban smart contracts to coordinate member contributions and automated payouts.",
     tags: ["Next.js", "TypeScript", "Stellar", "Soroban", "Rust"],
@@ -67,6 +73,7 @@ const projects = [
   {
     number: "07",
     name: "use-stellar",
+    ownership: "Team contribution",
     category: "Developer tooling · React library",
     description: "A reusable set of React hooks and provider utilities designed to simplify Stellar dApp development, including wallet connection, balances, payments, transactions and Soroban contract reads.",
     tags: ["React", "TypeScript", "Stellar SDK", "Soroban"],
@@ -76,6 +83,7 @@ const projects = [
   {
     number: "08",
     name: "Hunty",
+    ownership: "Team contribution",
     category: "Web · Mobile · Blockchain",
     description: "A cross-platform scavenger-hunt application concept combining location-based challenges, creator tools and on-chain rewards through Stellar and Soroban.",
     tags: ["Next.js", "React Native", "Expo", "TypeScript", "Stellar"],
@@ -85,6 +93,7 @@ const projects = [
   {
     number: "09",
     name: "StreamPay",
+    ownership: "Team contribution",
     category: "Fintech · Payment streaming",
     description: "A dashboard for managing Stellar-based payment streams, with wallet integration and security-focused network configuration and API versioning.",
     tags: ["Next.js", "React", "TypeScript", "Stellar"],
@@ -94,6 +103,7 @@ const projects = [
   {
     number: "10",
     name: "Predictify",
+    ownership: "Team contribution",
     category: "Blockchain · Prediction markets",
     description: "A decentralised prediction-market application concept for creating and participating in event markets, with Stellar wallet connectivity and smart-contract-based outcomes.",
     tags: ["Next.js", "React", "TypeScript", "Stellar", "Smart contracts"],
@@ -103,6 +113,7 @@ const projects = [
   {
     number: "11",
     name: "Fluxora",
+    ownership: "Team contribution",
     category: "Fintech · Treasury streaming dashboard",
     description: "A treasury dashboard and recipient portal interface for viewing capital flows, creating USDC streams and managing incoming payments.",
     tags: ["React", "TypeScript", "Vite", "React Router"],
@@ -246,7 +257,7 @@ export default function Home() {
             <article className="project-row" key={project.number}>
               <span className="project-number">{project.number}</span>
               <div className="project-main">
-                <p className="project-category">{project.category}</p>
+                <div className="project-labels"><span className={`project-ownership${project.ownership === "Team contribution" ? " project-ownership--contribution" : ""}`}>{project.ownership}</span><span className="project-category">{project.category}</span></div>
                 <h3>{project.name}</h3>
                 <p>{project.description}</p>
                 {project.screenshot && (
