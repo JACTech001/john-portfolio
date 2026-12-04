@@ -35,6 +35,79 @@ const projects = [
     description: "A marketplace concept focused on property discovery and pre-owned items, designed with room to grow beyond its initial market.",
     tags: ["Product design", "Web development"],
     github: "https://github.com/JACTech001/SOG",
+    status: "In development · No live demo yet",
+  },
+  {
+    number: "04",
+    name: "CroppTech Commerce",
+    category: "E-commerce · Full-stack application",
+    description: "A fashion commerce platform with a responsive storefront, customer authentication, cart and checkout flows, server-validated orders, Nigerian delivery configuration and protected bank-transfer receipt handling.",
+    tags: ["Next.js", "React", "Neon PostgreSQL", "Prisma", "Cloudinary"],
+    github: "https://github.com/JACTech001/cropptech-commerce",
+    status: "In development · Production catalogue and launch work ongoing",
+  },
+  {
+    number: "05",
+    name: "CroppTech Lead Finder",
+    category: "Business intelligence · Prospecting tool",
+    description: "A local-first prospect discovery dashboard for Nigerian businesses, with OpenStreetMap-powered search, qualification, contact research, outreach tracking and CSV, JSON and PDF exports.",
+    tags: ["Node.js", "JavaScript", "OpenStreetMap", "Nominatim", "Overpass"],
+    github: "https://github.com/JACTech001/cropptech-lead-finder",
+    status: "Local application · Runs on the user's computer",
+  },
+  {
+    number: "06",
+    name: "STELLAR",
+    category: "Blockchain · Fintech · Decentralised application",
+    description: "A blockchain-based rotating savings circles concept inspired by Ajo and Esusu, using Stellar and Soroban smart contracts to coordinate member contributions and automated payouts.",
+    tags: ["Next.js", "TypeScript", "Stellar", "Soroban", "Rust"],
+    github: "https://github.com/JACTech001/ajosav",
+    status: "In development · Smart-contract and product work ongoing",
+  },
+  {
+    number: "07",
+    name: "use-stellar",
+    category: "Developer tooling · React library",
+    description: "A reusable set of React hooks and provider utilities designed to simplify Stellar dApp development, including wallet connection, balances, payments, transactions and Soroban contract reads.",
+    tags: ["React", "TypeScript", "Stellar SDK", "Soroban"],
+    github: "https://github.com/JACTech001/use-stellar",
+    status: "Open-source library · See repository for current release status",
+  },
+  {
+    number: "08",
+    name: "Hunty",
+    category: "Web · Mobile · Blockchain",
+    description: "A cross-platform scavenger-hunt application concept combining location-based challenges, creator tools and on-chain rewards through Stellar and Soroban.",
+    tags: ["Next.js", "React Native", "Expo", "TypeScript", "Stellar"],
+    github: "https://github.com/JACTech001/hunty",
+    status: "In development · Web, mobile and reward flows evolving",
+  },
+  {
+    number: "09",
+    name: "StreamPay",
+    category: "Fintech · Payment streaming",
+    description: "A dashboard for managing Stellar-based payment streams, with wallet integration and security-focused network configuration and API versioning.",
+    tags: ["Next.js", "React", "TypeScript", "Stellar"],
+    github: "https://github.com/JACTech001/StreamPay-Frontend",
+    status: "In development · Frontend application",
+  },
+  {
+    number: "10",
+    name: "Predictify",
+    category: "Blockchain · Prediction markets",
+    description: "A decentralised prediction-market application concept for creating and participating in event markets, with Stellar wallet connectivity and smart-contract-based outcomes.",
+    tags: ["Next.js", "React", "TypeScript", "Stellar", "Smart contracts"],
+    github: "https://github.com/JACTech001/predictify-frontend",
+    status: "In development · Frontend application",
+  },
+  {
+    number: "11",
+    name: "Fluxora",
+    category: "Fintech · Treasury streaming dashboard",
+    description: "A treasury dashboard and recipient portal interface for viewing capital flows, creating USDC streams and managing incoming payments.",
+    tags: ["React", "TypeScript", "Vite", "React Router"],
+    github: "https://github.com/JACTech001/Fluxora-Frontend",
+    status: "Frontend implementation · Backend integration evolving",
   },
 ];
 
@@ -222,7 +295,7 @@ export default function Home() {
                 <div className="project-links">
                   {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">Live preview <ArrowUpRight size={14} /></a>}
                   <a href={project.github} target="_blank" rel="noreferrer">GitHub repository <ArrowUpRight size={14} /></a>
-                  {!project.demo && <span className="project-status">In development · No live demo yet</span>}
+                  {project.status && <span className="project-status">{project.status}</span>}
                 </div>
               </div>
               <span className="project-arrow" aria-hidden="true"><ArrowUpRight size={22} /></span>
