@@ -71,7 +71,7 @@ const projects = [
     description: "A reusable set of React hooks and provider utilities designed to simplify Stellar dApp development, including wallet connection, balances, payments, transactions and Soroban contract reads.",
     tags: ["React", "TypeScript", "Stellar SDK", "Soroban"],
     github: "https://github.com/JACTech001/use-stellar",
-    status: "Open-source library · See repository for current release status",
+    status: "Library project · See repository for current release status",
   },
   {
     number: "08",
