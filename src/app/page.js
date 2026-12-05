@@ -350,7 +350,7 @@ export default function Home() {
             <div className="experience-card__top">
               <span className="experience-card__label">PROFESSIONAL TRAINING</span>
             </div>
-            <h3>Software Development Trainee</h3>
+            <h3>Software Development Training</h3>
             <p className="experience-card__place">ACE ICT-Educational Enterprise</p>
             <p>Undertook software development training, building practical knowledge and skills in software development.</p>
           </article>
